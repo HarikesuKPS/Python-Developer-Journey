@@ -63,4 +63,4 @@ Display:
 
 [View Python Solution](./solution.py)
 
-**Status:** Exercise completed. GitHub solution upload pending.
+**Status:** Exercise completed.
