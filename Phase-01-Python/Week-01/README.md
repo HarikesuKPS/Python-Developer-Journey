@@ -17,7 +17,7 @@
 ## Daily Navigation
 
 - [Day 01 — Employee Information System](./Day-01/README.md)
-- Day 02 — Coming soon
+- Day 02 — [Day 02 — Employee Salary Calculator](./Day-02/README.md)
 - Day 03 — Coming soon
 - Day 04 — Coming soon
 - Day 05 — Coming soon
