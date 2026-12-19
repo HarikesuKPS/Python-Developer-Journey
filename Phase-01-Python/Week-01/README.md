@@ -6,7 +6,7 @@
 
 | Day | Exercise | Status |
 |---|---|---|
-| Day 01 | Employee Information System | In Progress |
+| Day 01 | Employee Information System | Completed |
 | Day 02 | Employee Salary Calculator | Completed |
 | Day 03 | Employee Eligibility Checker | Pending |
 | Day 04 | Customer Order Processing System | Upcoming |
